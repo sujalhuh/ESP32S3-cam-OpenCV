@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+*$py.class
+snap_*.jpg
+.DS_Store
+Thumbs.db
